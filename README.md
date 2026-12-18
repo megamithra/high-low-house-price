@@ -109,6 +109,22 @@ Two approaches are implemented:
 
 StandardScaler is used for feature scaling. Silhouette Score and PCA are included in the notebook for clustering evaluation and visualization.
 
+## 📸 Project Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](dashboard-overview.png)
+
+### 2. Price Distribution
+![Price Distribution](price-distribution.png)
+
+### 3. Cluster Comparison
+![Cluster Comparison](cluster-comparison.png)
+
+### 4. City-wise Analysis
+![City-wise Analysis](city-wise-analysis.png)
+
+### 5. Filtered House Data
+![Filtered House Data](filtered-house-data.png)
 ## 👩‍💻 Author
 
 **Megamithra**
